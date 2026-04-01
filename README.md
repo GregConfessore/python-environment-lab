@@ -1,1 +1,1 @@
-# python-environment-lab
+The purpose of this first  lab is lay the foundational ground rules for how we will be posting all our projects for the course using the correct filer, and folder organization to create a uniform and streamlined process to push a repository to github using the git bash tool. 
